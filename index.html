@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+    <meta name="viewport" content="width=1920">
+  <title>Home</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{background-repeat: no-repeat; background-blend-mode:normal; backdrop-filter: invert(100%); backdrop-filter: contrast(20%); background-color: rgb(177, 177, 177) ; background-size: 800px; background-position-y: 200px; background-position-x: 50% ;margin:0;background-image:url('https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExaW0wamJob3ZxajB3ZGZtM3JrcG1hMG0wNHJhOXI5YjNqeGxpZ2syNCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/eB5WYVSaOT0qUmHOWA/giphy.gif');font-family:Inter,system-ui,Arial}
+    .container{max-width:1900px;margin:0 auto; padding:40px; opacity: 80%;}
+
+    header{background-color: rgb(255, 255, 255); background-blend-mode:difference; background-image: url('https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExaTFudWptNHFmZ3o1aGJsam42OHdnMWVmNjhqeW1qNG00OTR6bW90eiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/mqtPFS4fEW092wPa9b/giphy.gif');
+      padding:22px;color:rgb(255, 255, 255)}
+    nav{display:flex;justify-content:space-between;align-items:center}
+    nav a{color:rgb(255, 255, 255);text-decoration:none;font-weight:600;margin-left:12px}
+    .cent{background:rgb(255, 255, 255);padding:20px;border-radius:9px;box-shadow:0 15px 15px rgba(0, 0, 0, 0.171)}
+    h1{margin-top:0}
+    .navlinks{display:flex; gap:14px; align-items:center}
+    .navlinks a{color:rgba(255,255,255,0.95); text-decoration:none; font-weight:600}
+    main{padding:40px 0}
+    .hero{display:flex; gap:0px; align-items:stretch}
+    .hero-left{flex:1}
+    .hero-right{width:230px; flex-shrink:0; display:flex; flex-direction:column; color: rgb(190, 67, 67);}
+    .card{background-size: 2000px; background-color: rgb(190, 67, 67); background-blend-mode:color-dodge; background-image: url('https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3bDRlbTBmNGlycWNyZ2x4enpmNmdmcnFndGtyMDJ1Z3ZtamV2aWlhNyZlcD12MV9naWZzX3JlbGF0ZWQmY3Q9Zw/l0Exm8xQJVmo1WtSU/giphy.gif'); border-radius:4px; padding:5px; box-shadow:0 6px 18px rgba(20, 20, 30, 0.438)}
+    h1{margin:0 0 10px 0; font-size:36px; color: white;}
+    .grid{display:grid; grid-template-columns:repeat(3,1fr); gap:10px; margin-top:6px}
+    .article{display:block; text-decoration:none}
+    .thumb{height:180px; border-radius:8px; overflow:hidden; background: rgba(255, 255, 255, 0); min-height: 300px;}
+    .thumb img{width:100%; height:auto; object-fit:fill; display:block}
+    .thumb2{height:180px; border-radius:8px; overflow:hidden; background: rgba(255, 255, 255, 0); min-height: 300px;}
+    .thumb2 img{width:50%; height:100%; object-fit:cover; display:block}
+    .thumb3{height:300px; border-radius:8px; overflow:hidden; background: rgba(255, 255, 255, 0); min-height: 300px;}
+    .thumb3 img{width:auto; height:auto; object-fit:cover; display:block}
+    .meta{font-size:13px; color:#ffffff; margin-top:8px}
+    footer{padding:28px 0; color:#ffffff}
+    .byline{font-weight:600; color:#ffffff}
+    a:link {
+      color: rgb(190, 67, 67);
+    }
+    a:visited {
+      color: rgb(190, 67, 67); 
+    }
+    a:hover {
+      color: rgb(209, 93, 93);
+      padding-left: 20px;
+      padding-right: 20px;
+      transition: padding-left 0.3s ease-in-out;
+      transition: padding-right 0.3s ease-in-out;
+
+    }
+    
+    a:active {
+      color: rgb(190, 67, 67);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <div class="navlinks">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="games.html">Game</a>
+          <a href="algo.html">Algorithm</a>
+          <a href="novel.html">Novel</a>
+          <a href="devv.html">gamedev-ing</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="hero">
+      <div class="hero-left card">
+        <h1>Featured</h1>
+
+        <div class="grid">
+          <a class="article card" href="about.html">
+            <div class="thumb2"><img src="https://scontent.fmnl25-4.fna.fbcdn.net/v/t39.30808-6/480755452_1145608090534524_1071391492521626742_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=a5f93a&_nc_eui2=AeEcniowcRV5Ib0CD0o_9YfaGbkvtkRAiDsZuS-2RECIO3Pj298IcxWTJLjz5peKZ2qnea9EaXhaRS3tVDUeh_4A&_nc_ohc=YprwTHlozaAQ7kNvwHzWqOk&_nc_oc=Admy3wl66ieZ9JZmAY-9UncbleH0ijkSaEyasH25AQOoPCPzj_Nto1U0VndyVYjHhxQ&_nc_zt=23&_nc_ht=scontent.fmnl25-4.fna&_nc_gid=GdeCZmPwR9Wi7BnyI9Lu6w&oh=00_AfYwNan6GKvaRPWaH6mOuhSqyyAgsYbg_Su8WXfgCIiF2Q&oe=68D6D932" alt="author pfp"></div>
+            <div class="meta"><span class="byline">Author ( history, etc.. )</span></div>
+          </a>
+
+          <a class="article card" href="games.html">
+            <div class="thumb"><img src="https://preview.redd.it/introducing-lunis-v0-4vququi4dsif1.jpeg?width=640&crop=smart&auto=webp&s=a67d701c37587919752837b6d6fabe1a09762c64" alt="Lunis pvp build tutorial image"></div>
+            <div class="meta"><span class="byline">Sandbox game ( exploits, engineering ) ( 6 years, 800+ hrs )</span></div>
+          </a>
+
+          <a class="article card" href="algo.html">
+            <div class="thumb"><img src="https://preview.redd.it/a10-warthog-v0-3r59pb31qo9f1.jpg?width=1080&crop=smart&auto=webp&s=ae01b01ca003b511c99d35637e46ea06eb4309c1" alt="Image of Plane Crazy Compress locks"></div>
+            <div class="meta"><span class="byline">Algorithm development</span></div>
+          </a>
+        </div>
+
+        <div style="margin-top:20px; display:grid; grid-template-columns:repeat(3,1fr); gap:18px">
+          <a class="article card" href="novel.html">
+            <div class="thumb" style="height:120px"><img src="https://miro.medium.com/v2/0*2A1QWslkLsIwgrtA.jpg" alt="Image in movie 'Look Back'"></div>
+            <div class="meta">Novel creation</div>
+          </a>
+
+          <a class="article card" href="devv.html">
+            <div class="thumb3" style="height:120px"><img src="https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/optimized/5X/a/6/0/a/a60a12d1cd27ab3113dff70ac4c67edb2ce9dd8a_2_690x457.png" alt="camera gear"></div>
+            <div class="meta">Gamedev (Lua)</div>
+          </a>
+
+          <a class="article card" href="psychology.html">
+            <div class="thumb" style="height:120px"><img src="https://i.ytimg.com/vi/BPOd_dYTgC4/mqdefault.jpg" alt="Image of AQAL applied theory"></div>
+            <div class="meta">Psychology interests</div>
+          </a>
+        </div>
+      </div>
+
+      <aside class="hero-right">
+        <div class="card">
+          <h3>Aldein Bauto</h3> 
+          <p>Loves: Algorithm heuristics, gamedev-ing, creating game exploits, aerospace, Un sospiro, Ballade no. 1 in G minor, niche music genres, psychology in depth, etc... I bet my gif effect is annoying, so here's a <a href="about.html">link</a> to some of my history</p>
+        </div>
+
+        <div style="height:20px"></div>
+
+        <div class="card">
+          <h4> WIP</h4>
+          <p>Changes in format, descriptions, and images will be added soon!</p>
+        </div>
+      </aside>
+    </div>
+  </main>
+</body>
+</html>
